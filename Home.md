@@ -12,7 +12,9 @@
 
 <div align="left"?
   <a href="https://www.youtube.com/">
-  ![alt](download.png)
+  ![video](https://github.com/pradeepasaravanakumar-glitch/technical/edit/main/unnamed.jpg)
+
+
 <div>
 ### how r u
 
