@@ -10,7 +10,10 @@
 
 ![image](https://raw.githubusercontent.com/pradeepasaravanakumar-glitch/technical/refs/heads/main/download.jfif)
 
-
+<div align="left"?
+  <a href="https://www.youtube.com/">
+  ![alt](url)
+<div>
 ### how r u
 
 | **col1** | **col2** | **col3** |
