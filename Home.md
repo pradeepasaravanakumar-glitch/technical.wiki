@@ -8,7 +8,7 @@
 
 
 
-![image](https://github.com/pradeepasaravanakumar-glitch/technical/commits?author=pradeepasaravanakumar-glitch)
+![image](https://raw.githubusercontent.com/pradeepasaravanakumar-glitch/technical/refs/heads/main/download.jfif)
 
 
 ### how r u
