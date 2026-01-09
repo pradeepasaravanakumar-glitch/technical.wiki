@@ -8,7 +8,7 @@
 
 
 
-![image](url)
+![image](https://github.com/pradeepasaravanakumar-glitch/technical/commits?author=pradeepasaravanakumar-glitch)
 
 
 ### how r u
