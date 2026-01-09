@@ -1,9 +1,15 @@
-1. [1](#welcome-to-the-technical-wiki)
+1. [1](how-r-u)
 
 
 # Welcome to the technical wiki!
 
 ## Hi all
+
+
+
+
+
+
 
 ### how r u
 
