@@ -1,4 +1,4 @@
-[1](Hiall)
+1. [1](Hiall)
 
 
 # Welcome to the technical wiki!
