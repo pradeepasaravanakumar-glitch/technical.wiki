@@ -10,9 +10,11 @@
 
 ![image](https://raw.githubusercontent.com/pradeepasaravanakumar-glitch/technical/refs/heads/main/download.jfif)
 
-<div align="left"?
-  <a href="https://www.youtube.com/">
-  ![video](https://github.com/pradeepasaravanakumar-glitch/technical/edit/main/unnamed.jpg)
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=puzDTRRbJx4">
+   <img src="https://img.youtube.com/vi/puzDTRRbJx4/0.jpg" dty;e="width:100%;">
+
+</a>
 
 
 <div>
