@@ -1,4 +1,4 @@
-1. [1](Hiall)
+1. [1](#welcome-to-the-technical-wiki)
 
 
 # Welcome to the technical wiki!
