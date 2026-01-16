@@ -27,4 +27,4 @@
 [click here](https://mycareer.accenture.com/logout)
 
 
-[![Watch on Instagram](https://github.com/pradeepasaravanakumar-glitch/technical/blob/aaa4a9a39a71a52d98021443a6bc0367fb6af685/download%20(1).jfif)](https://www.instagram.com/reel/DMjsHvWyLTn/?utm_source=ig_web_copy_link)
+[![Watch on Instagram]](https://www.instagram.com/reel/DMjsHvWyLTn/?utm_source=ig_web_copy_link)
