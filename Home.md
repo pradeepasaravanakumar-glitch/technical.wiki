@@ -1,8 +1,8 @@
-TOC
-1. 
+#**TOC**
+1. [hi](https://github.com/pradeepasaravanakumar-glitch/technical/wiki/Home/_edit#welcome-to-the-technical-wiki)
 
-1. [1](how-r-u)
-
+1. [look](#hi-all)
+1. [image](https://github.com/pradeepasaravanakumar-glitch/technical/wiki/Home/_edit#image)
 
 # Welcome to the technical wiki!
 
@@ -11,6 +11,7 @@ TOC
 
 
 
+### image 
 ![image](https://raw.githubusercontent.com/pradeepasaravanakumar-glitch/technical/refs/heads/main/download.jfif)
 
 <div align="left">
